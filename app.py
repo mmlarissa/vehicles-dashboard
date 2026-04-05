@@ -19,8 +19,8 @@ if st.button('Criar histograma'):
     )
 
     fig.update_layout(
-        x_title='Quilometragem',
-        y_title='Quantidade de carros'
+        xaxis_title='Quilometragem',
+        yaxis_title='Quantidade de carros'
     )
 
     st.plotly_chart(fig)
@@ -37,8 +37,8 @@ if st.button('Criar gráfico de dispersão'):
     )
 
     fig.update_layout(
-        x_title='Quilometragem',
-        y_title='Preço'
+        xaxis_title='Quilometragem',
+        yaxis_title='Preço'
     )
 
     st.plotly_chart(fig)
